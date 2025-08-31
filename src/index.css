@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+
+@theme {
+  --font-family-Playfair: "Playfair Display", sans-serif;
+  --font-family-Fira: "Fira Sans", serif;
+  --color-background: #f8fafc;
+  --color-accent: #f59e0b;
+  --color-primary: #f81539;
+  --color-default: #3e3232;
+}
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
