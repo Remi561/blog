@@ -65,8 +65,10 @@ const router = createBrowserRouter(
   createRoutesFromElements(
     <Route element={<Suspense fallback={<Loading/>}>
       <Layout/>
-    </Suspense>} errorElement={ <Error />} hydrateFallbackElement={<Loading/>} >
-      <Route path="/" element={<Home />} loader={async() => {
+    </Suspense>}  >
+      
+      <Route index errorElement={<Error />}  hydrateFallbackElement={<Loading />} >
+          <Route path="/" element={<Home />} loader={async() => {
         const { data:blogs, error } = await supabase.from('blog_posts').select('*')
         if (error) {
           return ({error: error.message})
@@ -311,6 +313,8 @@ const router = createBrowserRouter(
         />
       </Route>
       <Route path="*" element={<NotFound />} />
+      </Route>
+      
     </Route>,
 
     

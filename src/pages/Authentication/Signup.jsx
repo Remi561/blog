@@ -8,7 +8,7 @@ const Signup = () => {
   const navigate = useNavigation();
   return (
     <section className="h-[calc(100vh-11rem)] flex items-center  flex-col justify-center">
-      <div className="backdrop-blur-md bg-white/10 border border-white/30 rounded-xl shadow-lg w-1/2 p-6">
+      <div className="backdrop-blur-md bg-white/10 border border-white/30 rounded-xl shadow-lg w-full max-w-[600px] p-6">
         <h2 className="text-3xl font-family-sans font-extra text-center uppercase mb-4 dark:text-white">
           Sign up
         </h2>

@@ -9,7 +9,7 @@ const Error = () => {
   
     <div className='bg-red-100 flex items-center border-red-400 text-red-700 px-4 py-3 rounded relative' role=''>
       <strong className='font-bold'>Error!</strong>
-      <span className='block sm:inline'> Something went wrong. Please try again later.</span>
+      <span className='block sm:inline'> Something went wrong. Please try again later { error }</span>
     </div>
   )
 }

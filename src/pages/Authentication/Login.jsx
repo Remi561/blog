@@ -21,8 +21,8 @@ const Login = () => {
   console.log(navigate);
   return (
     <>
-      <section className="h-[calc(100vh-11rem)] flex items-center  flex-col justify-center">
-        <div className="backdrop-blur-md bg-white/10 border border-white/30 rounded-xl shadow-lg w-1/2 p-6">
+      <section className="h-[calc(100vh-11rem] flex items-center  flex-col justify-center">
+        <div className="backdrop-blur-md bg-white/10 border w-full max-w-[600px] border-white/30 rounded-xl shadow-lg  p-6">
           <h2 className="text-3xl font-family-sans font-extra text-center uppercase mb-4 dark:text-white">
             Login
           </h2>
