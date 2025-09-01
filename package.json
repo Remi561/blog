@@ -1,5 +1,6 @@
 {
   "name": "blog-post",
+  "homepage": "https://Remi561.github.io/blog",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,7 +8,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@react-google-maps/api": "^2.20.7",
@@ -17,6 +20,7 @@
     "browser-image-compression": "^2.0.2",
     "clsx": "^2.1.1",
     "firebase": "^11.9.0",
+    "gh-pages": "^6.3.0",
     "motion": "^12.23.12",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
